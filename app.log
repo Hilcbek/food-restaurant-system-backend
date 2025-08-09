@@ -1,0 +1,126 @@
+2025-08-09T08:25:22.510Z [32minfo[39m Error occurd in the .env file! "MONGODB_URL" is required
+2025-08-09T08:25:57.599Z [32minfo[39m Error occurd in the .env file! "ENCRYPTION_KEY" is required
+2025-08-09T08:26:07.448Z [32minfo[39m Error occurd in the .env file! "ENCRYPTION_KEY" is required
+2025-08-09T08:26:21.583Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:26:49.848Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:26:49.853Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:26:59.882Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:26:59.887Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:27:31.023Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:27:31.030Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:27:35.956Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:27:35.961Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:27:40.978Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:27:40.984Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:27:44.725Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:27:44.730Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:27:47.302Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:27:47.308Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:28:09.854Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:28:09.860Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:28:13.080Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:28:13.086Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:28:23.220Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:28:23.225Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:28:48.683Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:28:48.688Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:28:50.314Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:28:50.319Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:28:54.276Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:28:54.281Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:28:55.734Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:28:55.740Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:29:05.640Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:29:05.645Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:29:10.320Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:29:10.326Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:29:13.667Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:29:13.672Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:29:17.665Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:29:17.670Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:29:20.579Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:29:20.584Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:29:27.145Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:29:27.153Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:29:51.725Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:29:51.731Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:29:54.503Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:29:54.508Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:29:55.868Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:29:55.873Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:30:02.172Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:30:02.178Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:30:07.696Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:30:07.701Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:30:10.510Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:30:10.515Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:30:11.730Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:30:11.735Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:30:17.402Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:30:17.406Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:30:21.506Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:30:21.511Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:30:38.827Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:30:38.831Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:30:40.640Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:30:40.645Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:30:44.951Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:30:44.958Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:30:56.396Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:30:56.404Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:31:07.719Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:31:07.724Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:31:17.902Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:31:17.908Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:31:23.196Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:31:23.202Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:31:30.599Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:31:30.605Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:31:33.628Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:31:33.634Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:31:47.974Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:31:47.979Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:31:49.805Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:31:49.811Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:31:53.563Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:31:53.568Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:32:00.302Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:32:00.309Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:32:08.242Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:32:08.246Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:32:15.499Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:32:15.505Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:32:20.859Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:32:20.865Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:32:23.641Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:32:23.646Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:32:27.354Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:32:27.359Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:32:43.429Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:32:43.434Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:32:46.519Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:32:46.526Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:32:47.856Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:32:47.861Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:32:51.644Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:32:51.648Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:33:01.873Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:33:01.881Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:33:04.904Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:33:04.909Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:33:08.473Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:33:08.478Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:33:12.930Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:33:12.934Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:33:16.392Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:33:16.398Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:33:24.919Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:33:24.925Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:33:28.488Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:33:28.493Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:33:33.711Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:33:33.718Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:33:38.815Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:33:38.820Z [32minfo[39m Server is running on port 3000
+2025-08-09T08:33:47.783Z [32minfo[39m Db is connected successfully!
+2025-08-09T08:33:47.788Z [32minfo[39m Server is running on port 3000
