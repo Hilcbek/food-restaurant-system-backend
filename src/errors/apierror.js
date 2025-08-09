@@ -1,4 +1,4 @@
-import { AppError } from './apperror';
+import { AppError } from './apperror.js';
 import httpStatus from 'http-status';
 export class ApiError extends AppError {
   constructor(

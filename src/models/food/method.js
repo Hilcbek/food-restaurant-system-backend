@@ -1,6 +1,6 @@
 import httpStatus from 'http-status';
-import Food from '.';
-import { ApiError } from '../../errors/apierror';
+import Food from './index.js';
+import { ApiError } from '../../errors/apierror.js';
 export const createFood = async function () {
   const newFood = await this.save();
   return {

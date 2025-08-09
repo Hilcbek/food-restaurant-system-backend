@@ -1,6 +1,6 @@
 import { model } from 'mongoose';
 import * as foodMethod from './method.js';
-import foodSchema from './schema';
+import foodSchema from './schema.js';
 import * as foodStatics from './statics.js';
 import * as constatnts from '../../utils/constant.js';
 foodSchema.method(foodMethod);

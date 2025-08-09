@@ -22,6 +22,7 @@ const foodSchema = new mongoose.Schema(
       type: Number,
       default: true,
     },
+    
   },
   {
     timestamps: true,
